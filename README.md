@@ -95,17 +95,19 @@ Visualizing the probability law of stochastic processes along with the geometry 
 
 **Data & Numerical Computing**
 
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
 **Quantitative Modeling & Machine Learning**
 
 ![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=flat-square)
 ![arch](https://img.shields.io/badge/arch-2F4F4F?style=flat-square)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![JAX](https://img.shields.io/badge/JAX-5E35B1?style=flat-square&logo=python&logoColor=white)
+<!-- ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) -->
+
 
 **Visualization & Workflow**
 
