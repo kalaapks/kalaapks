@@ -50,7 +50,7 @@ Targeting roles in **Quantitative Research and Machine Learning**.
 
 ### 1. `lagshape` · [Repository](https://github.com/kalaapks/lagshape)
 
-Visualizing ARMA processes in 2D or 3D in a single line of code, and diagnosing whether fitted time-series data genuinely matches an ARMA specification by comparing *cloud*-features.
+Visualizing ARMA processes in 2D or 3D in a single line of code, and diagnosing whether fitted time-series to market data genuinely matches an ARMA specification by comparing *cloud*-features.
 
 <p align="center">
   <img src="images/sweep.gif" alt="Lagshape parameter sweep animation" width="49%">
@@ -77,7 +77,7 @@ Visualizing the probability law of stochastic processes along with the geometry 
 
 <p align="center">
   <img src="images/reweight_bm.gif" alt="Change of drift under Esscher tilt parameter" width="100%"><br>
-  <em>Change of drift controlled by Esscher's tilt parameter θ in the browser</em>
+  <em>Change of drift controlled by Esscher's tilt parameter θ </em>
 </p>
 
 `Python` · `NumPy` · `SciPy` · `statsmodels` · `Plotly`
@@ -103,8 +103,8 @@ Visualizing the probability law of stochastic processes along with the geometry 
 
 **Quantitative Modeling & Machine Learning**
 
-![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=flat-square)
-![arch](https://img.shields.io/badge/arch-2F4F4F?style=flat-square)
+![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=flat-square&logo=python&logoColor=white)
+![arch](https://img.shields.io/badge/arch-2F4F4F?style=flat-square&logo=python&logoColor=white)
 ![JAX](https://img.shields.io/badge/JAX-5E35B1?style=flat-square&logo=python&logoColor=white)
 <!-- ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) -->
 
