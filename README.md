@@ -103,9 +103,9 @@ Visualizing the probability law of stochastic processes along with the geometry 
 
 **Quantitative Modeling & Machine Learning**
 
+![JAX](https://img.shields.io/badge/JAX-5E35B1?style=flat-square&logo=python&logoColor=white)
 ![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=flat-square&logo=python&logoColor=white)
 ![arch](https://img.shields.io/badge/arch-2F4F4F?style=flat-square&logo=python&logoColor=white)
-![JAX](https://img.shields.io/badge/JAX-5E35B1?style=flat-square&logo=python&logoColor=white)
 <!-- ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) -->
 
 
